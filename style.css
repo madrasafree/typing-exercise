@@ -201,3 +201,24 @@ img.answer{
     border-radius: 50%;
     margin-bottom:10px;
 }
+
+/* ------------------------------------------------------------------ */
+/* Embedded in an iframe (courses, mobile app)                         */
+/*                                                                     */
+/* The course sets a fixed iframe height, often with scrolling="no",   */
+/* so whatever does not fit is unreachable. "embedded" is set in       */
+/* index.html. <body> becomes the scroller, which works even with      */
+/* scrolling="no".                                                     */
+/* ------------------------------------------------------------------ */
+
+html.embedded {
+    height: 100%;
+    overflow: hidden;
+}
+
+html.embedded body {
+    height: 100%;
+    margin: 0;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
